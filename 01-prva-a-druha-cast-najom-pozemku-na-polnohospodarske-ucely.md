@@ -42,6 +42,13 @@ Odsek 5 je ochranným ustanovením proti obchádzaniu zákona. Pravidlá o píso
 
 Príklad: Vlastník prenechá roľníkovi pozemok „bezplatne na obrábanie“ ústnou dohodou. Hoci nejde o nájom, na takýto vzťah sa podľa odseku 5 primerane uplatní požiadavka jednoznačného vymedzenia predmetu, trvania a spôsobu skončenia; ak sa nepredĺži do 31. decembra 2030 a neupraví, hrozí jeho zánik podľa § 24h ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/137/2019](https://www.nsud.sk/data/att/b5a/513515.75e8fd.pdf) — 29. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-137-2019.md)
+  > „Výška tohto bezdôvodného obohatenia zodpovedá obvyklému nájomnému, ktoré by žalobcom, ako vlastníkom nehnuteľnosti musela žalovaná zaplatiť, ak by užívala nehnuteľnosť na základe nájomnej zmluvy a v danom prípade bola táto výška nájomného stanovená podľa § 10 ods. 1 zákona č. 504/2003 Z.z., ktorý sa však vzťahuje na pozemok uvedený v § 1 ods. 2 písm. a/ alebo písm. c/ tohto zákona, nie však na pozemok zastavený stavbou na poľnohospodárske účely (§ 1 ods. 2 písm. b/ tohto zákona). Pokiaľ by odvolací súd postupoval pri stanovení výšky bezdôvodného obohatenia podľa § 10 ods. 2 zákona č. 504/2003 Z.z., najmä druhej vety, dospel by k záveru o potrebe zodpovedania a vo svojom odôvodnení premietnutia, či pozemok vo vlastníctve žalobcov definovaný ako „pozemok na poľnohospodárske účely“ (§ 1 ods. 2 písm. b/ zákona č. 504/2003 Z.z.) slúži na poľnohospodárske účely, resp. na vykonávanie poľnohospodárskej činnosti pri prevádzkovaní podniku žalovanou (§ 7 ods. 1 zákona č. 504/2003 Z.z.).“
+- *NS SR* [4Cdo/119/2024](https://obcan.justice.sk/content/public/item/efc51dc7-f83d-40d6-9057-25c312e3db0a) — 29. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-119-2024.md)
+  > „Je zrejmé, že osobitný predpis, ktorý bol v danej veci aplikovaný, neurčuje výšku bezdôvodného obohatenia a nestanovuje ani presnú výšku nájomného za užívanie poľnohospodárskeho pozemku. Upravuje určité špecifiká a osobitosti pri nájme pozemku na poľnohospodárske účely, ako napr. minimálnu dobu nájmu, pričom pri určení obvyklého nájomného v danom mieste a čase (a v dôsledku toho aj pri určení výšky bezdôvodného obohatenia) je u takého užívania pozemkov opodstatnené z neho vychádzať.“
+
 ### § 1a
 
 **Znenie predpisu:**
@@ -287,6 +294,12 @@ Odsek 6 zakazuje dať do podnájmu pozemky v správe a nakladaní fondu, okrem p
 
 Príklad: Hodnota prenajatej pôdy podľa osobitného predpisu je 600 eur; minimálne nájomné je 18 eur ročne. Pri parcele s hodnotou 50 eur by vypočítané nájomné bolo 1,50 eura, a strany sa preto môžu dohodnúť na bezodplatnom užívaní, ktoré bude výpožičkou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/137/2019](https://www.nsud.sk/data/att/b5a/513515.75e8fd.pdf) — 29. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-137-2019.md)
+  > „Vo svojom rozhodnutí mal odvolací súd síce za preukázané, že predmetný pozemok vo vlastníctve žalobcov je pozemkom zastaveným stavbou (žalovanej) na poľnohospodárske účely do 24. júna 1991, v dôsledku čoho konštatoval, že v danom prípade výšku nájomného je potrebné určiť podľa § 10 zákona č. 504/2003 Z.z., nevysporiadal sa však s otázkou využívania sporného pozemku na poľnohospodárske účely žalovanou, ktorú namietali žalobcovia vo svojom odvolaní. V tejto súvislosti dovolací súd považuje za potrebné uviesť, že výšku bezdôvodného obohatenia vyjadruje peňažná čiastka, ktorú by obvykle bolo nevyhnutné vynaložiť v danom mieste a čase za porovnateľné užívanie veci. Pokiaľ je výška obvyklého nájomného v danom mieste a čase závislá aj na účele a spôsobe užívania, treba prihliadnuť aj na podstatu (spôsob a rozsah) faktického užívania subjektom, ktorý sa bezdôvodne obohatil (pozri rozhodnutie Najvyššieho súdu Slovenskej republiky z 30. júla 2008 sp.zn. 3 Cdo 252/2007).“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 10 ods. 2 (pozemky zastavané stavbami na poľnohospodárske účely do 24. júna 1991); súčasné znenie toto časové obmedzenie neobsahuje.
+
 ### § 12
 
 **Znenie predpisu:**
@@ -324,6 +337,11 @@ Odsek 5 pre neprístupné alebo racionálne neužívateľné pozemky užívané 
 Odsek 6 upravuje zmenu v osobe ovládajúcej nájomcu. Ak počas nájmu dôjde k predaju podniku, predaju väčšinového podielu podľa § 114 ods. 1 Obchodného zákonníka, väčšiny majetkových podielov (poznámka [12a]) alebo väčšiny akcií (poznámka [12b]) nájomcu, nájomca to musí 15 dní zverejniť na úradnej tabuli obce, kde sa pozemok nachádza. Prenajímateľ potom môže do šiestich mesiacov od zvesenia oznámenia nájom ukončiť; nájom zaniká po zbere úrody. Ak nájomca povinnosť nesplní, lehota plynie od momentu, keď sa prenajímateľ o zmene dozvedel.
 
 Príklad: Užívateľ obhospodaruje pozemok bez zmluvy a 1. marca doručí vlastníkovi návrh nájomnej zmluvy s poučením podľa odseku 4. Vlastník do 1. mája nereaguje; od tohto dňa sa predpokladá vznik nájmu na neurčitý čas. Bez poučenia by nájom nevznikol a užívateľ by zostal v pozícii užívateľa bez oprávnenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/19/2022](https://obcan.justice.sk/content/public/item/1e66c807-a935-4cf8-9a43-3311396bc706) — 27. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-19-2022.md)
+  > „Odvolací súd totiž používa toto slovné spojenie s odkazom na § 12 ods. 5 zákona č. 504/2003 Z. z. („zákonný nájom v zmysle § 12 ods. 5 zákona č. 504/2003 Z. z.“), avšak v súčasnosti účinné (a aj v čase vydania napadnutého rozsudku účinné) ustanovenie § 12 ods. 5 zákona č. 504/2003 Z. z. neupravuje zákonný nájom, ale použitie postupu podľa § 12a, ak vlastník žiada o vrátenie a prevzatie pozemku, ktorý je užívaný bez nájomnej zmluvy. Zákonnú fikciu vzniku nájomného vzťahu (ktorú by bolo možné označiť ako zákonný nájom) ustanovuje § 12 ods. 4 zákona č. 504/2003 Z. z.“
 
 ### § 12a
 
@@ -422,6 +440,13 @@ Odsek 9 vymenúva dôvody, pre ktoré rozhodnutie stráca platnosť: právoplatn
 Odseky 15 až 21 obsahujú doplňujúce pravidlá. Nájomca oznámi vznik podnájmu vlastníkovi pozemku, na ktorom podnájom vznikol, do 30 dní. Pri podielovom spoluvlastníctve sa výmera počíta ako súčet výmer pripadajúcich na podiely žiadateľa, celú výmeru musí obhospodarovať jedna osoba (okrem fondu) a § 139 ods. 2 Občianskeho zákonníka sa nepoužije. Pri pozemkoch menších ako 2 000 m² sa postup nepoužije, ak by vznikol ťažko užívateľný pozemok alebo by náklady prevýšili hodnotu, ibaže vlastníci malých pozemkov požiadajú spoločne. Postup môže použiť aj budúci obhospodarovateľ s novou nájomnou zmluvou, nájomca a nadobúdateľ pozemku. Postup je vylúčený v obvode schváleného projektu pozemkových úprav (odsek 19).
 
 Príklad: Vlastníčka 3 ha ornej pôdy rozptýlenej v trinástich parcelách uprostred 400-hektárového bloku družstva chce pôdu prenajať mladému farmárovi. Po skončení nájmu písomne požiada družstvo o podnájomnú zmluvu k 3 ha na okraji bloku. Ak družstvo do 60 dní zmluvu neuzavrie, požiada okresný úrad o rozhodnutie; po predložení rozdeľovacieho plánu úrad rozhodne o vzniku podnájmu k určeným pozemkom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/19/2022](https://obcan.justice.sk/content/public/item/1e66c807-a935-4cf8-9a43-3311396bc706) — 27. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-19-2022.md)
+  > „Za dôvodnú považoval dovolací súd námietku žalobcov, že v súdnom konaní o vypratanie pozemku resp. o odstránenie stavby nie je možné prístupnosť a racionálnu užívateľnosť pozemku, na ktoré odkazujú ustanovenia § 12 ods. 5 a § 12a zákona č. 504/2003 Z. z., posudzovať výlučne s odkazom na interný riadiaci dokument orgánov štátnej správy, ako je usmernenie alebo metodický pokyn. Samozrejme, takýto dokument je možné (a z dôvodu právnej istoty aj vhodné) vziať do úvahy, avšak je potrebné zdôrazniť, že nejde o prameň práva (iba o výklad správnych orgánov).“
+  >
+  > „Na rozhodovanie o vydaní (vyprataní) pozemku nemá správny orgán kompetenciu, toto patrí plne do právomoci súdov. V rámci tohto konania môžu súdy ako predbežnú otázku skúmať aj to, či sa na predmetné pozemky vzťahujú ustanovenia § 12 ods. 5 a § 12a zákona č. 504/2003 Z. z.“
 
 ### § 12b
 
@@ -690,3 +715,9 @@ Odsek 5 vymenúva evidencie vedené okresným úradom: podnájomné vzťahy zo z
 Podľa § 22 ods. 2 sa evidenčné povinnosti podľa odsekov 2 a 3 vzťahujú aj na nájomcu, ktorý nepodniká, ak žiada o podporu. Na neupravené ústne vzťahy pri prevádzkovaní podniku dopadá § 24h ods. 3.
 
 Príklad: Pozemok má troch spoluvlastníkov s podielmi 1/2, 1/4 a 1/4. Nájomca A má zmluvu s vlastníkom polovice a s jedným štvrtinovým spoluvlastníkom (spolu 3/4), nájomca B so zvyšnou štvrtinou. Pozemok je oprávnený užívať nájomca A; B má len práva, ktoré mu zákon priznáva.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Svk/9/2024](https://obcan.justice.sk/content/public/item/7d040d68-85f8-41da-9c68-0ba80ab6c13f) — 26. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Svk-9-2024.md)
+  > „Čo sa týka argumentácie správneho súdu poukazom na ustanovenie § 14 ods. 1 zákona č. 504/ 2003 Z. z., túto kasačný súd vníma iba ako podpornú, z ktorej pre účely prejednávanej veci možno vyabstrahovať najmä to, že slovenskému právnemu poriadku nie je cudzí právny inštitút prenájmu „iba“ podielu na pozemku.“
+  *Poznámka:* Vec sa týkala nájmu spoluvlastníckeho podielu k pozemku pod vodnou plochou; § 14 ods. 1 kasačný súd použil len podporne.
