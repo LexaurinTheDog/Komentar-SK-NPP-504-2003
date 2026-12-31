@@ -8,7 +8,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 4 rozhodnutia, 
 |---|---|---|---|---|---|
 | NS SR | [1Cdo/19/2022](NS-SR-1Cdo-19-2022.md) | 27. 9. 2023 | uznesenie | § 12; § 12a | [NS-SR-1Cdo-19-2022.md](NS-SR-1Cdo-19-2022.md) |
 | NS SR | [4Cdo/119/2024](NS-SR-4Cdo-119-2024.md) | 29. 10. 2025 | uznesenie | § 1 | [NS-SR-4Cdo-119-2024.md](NS-SR-4Cdo-119-2024.md) |
-| NS SR | [4Cdo/137/2019](NS-SR-4Cdo-137-2019.md) | 29. 4. 2020 | rozsudok | § 1; § 10 | [NS-SR-4Cdo-137-2019.md](NS-SR-4Cdo-137-2019.md) |
+| NS SR | [4Cdo/137/2019](NS-SR-4Cdo-137-2019.md) | 29. 4. 2020 | uznesenie | § 1; § 10 | [NS-SR-4Cdo-137-2019.md](NS-SR-4Cdo-137-2019.md) |
 | NSS SR | [8Svk/9/2024](NSS-SR-8Svk-9-2024.md) | 26. 3. 2026 | rozsudok | § 14 | [NSS-SR-8Svk-9-2024.md](NSS-SR-8Svk-9-2024.md) |
 
 **Ustanovenia bez judikatúry z miestnych zdrojov (31):** § 1a, § 2, § 2a, § 3, § 4, § 4a, § 5, § 6, § 7, § 8, § 9, § 12b, § 12c, § 13, § 15, § 16, § 17, § 18, § 19, § 22, § 23, § 24, § 24a, § 24b, § 24c, § 24d, § 24e, § 24f, § 24g, § 24h, § 25
